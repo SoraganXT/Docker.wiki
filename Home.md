@@ -12,3 +12,5 @@ Deze punten zullen we bespreken in deze wiki:
 - Basiscommando’s
 - Uitleg Dockerfile's
 - Uitleg Docker Compose
+
+1.Inleiding tot Docker
